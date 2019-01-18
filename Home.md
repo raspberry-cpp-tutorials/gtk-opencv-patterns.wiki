@@ -6,6 +6,11 @@ Further reading:
 - See an example of multi-threading. Note the use of Glib::Dispatcher: https://developer.gnome.org/gtkmm-tutorial/stable/sec-multithread-example.html.en
 - Using a Glib::Dispatcher: https://developer.gnome.org/gtkmm-tutorial/stable/sec-using-glib-dispatcher.html.en
 
+# Event handlers return value
+- https://developer.gnome.org/gtkmm-tutorial/stable/sec-xeventsignals.html.en
+- *true* if the event has been handled, and nothing is left to do. In this case the event is considered as dealt with.
+- *false* if the event has not been handled, or there is still work to do. In this case, the event is transmitted to the parent. 
+
 # You can't just launch a thread and forget about it
 
 The thread variable should not go out of scope while the thread is still running:
