@@ -11,6 +11,10 @@ Further reading:
 - *true* if the event has been handled, and nothing is left to do. In this case the event is considered as dealt with.
 - *false* if the event has not been handled, or there is still work to do. In this case, the event is transmitted to the parent. 
 
+# Having debug symbols by default
+
+- https://cmake.org/pipermail/cmake/2008-September/023808.html
+
 # You can't just launch a thread and forget about it
 
 The thread variable should not go out of scope while the thread is still running:
