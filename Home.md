@@ -11,6 +11,10 @@ Further reading:
 - *true* if the event has been handled, and nothing is left to do. In this case the event is considered as dealt with.
 - *false* if the event has not been handled, or there is still work to do. In this case, the event is transmitted to the parent. 
 
+# Include order
+- https://stackoverflow.com/questions/2762568/c-c-include-header-file-order
+- https://stackoverflow.com/questions/11639809/should-i-repeat-inclusions-in-cpp-and-h
+
 # Having debug symbols by default
 
 - https://cmake.org/pipermail/cmake/2008-September/023808.html
