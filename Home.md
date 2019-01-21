@@ -25,6 +25,9 @@ The thread variable should not go out of scope while the thread is still running
 - *Terminate called without an active exception*
 - https://stackoverflow.com/questions/13999432/stdthread-terminate-called-without-an-active-exception-dont-want-to-joi
 
+# How to build a singleton
+- https://stackoverflow.com/questions/9968162/destructor-for-static-fields-singleton-realization
+
 # A class to launch a thread
 
 - https://stackoverflow.com/questions/2938571/how-to-declare-a-function-that-accepts-a-lambda
