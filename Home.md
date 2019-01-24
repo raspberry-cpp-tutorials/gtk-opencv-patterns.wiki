@@ -31,3 +31,6 @@ The thread variable should not go out of scope while the thread is still running
 # A class to launch a thread
 
 - https://stackoverflow.com/questions/2938571/how-to-declare-a-function-that-accepts-a-lambda
+
+# To measure elapsed time:
+- https://stackoverflow.com/questions/13263277/difference-between-stdsystem-clock-and-stdsteady-clock
