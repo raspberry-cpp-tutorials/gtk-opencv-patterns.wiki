@@ -34,3 +34,8 @@ The thread variable should not go out of scope while the thread is still running
 
 # To measure elapsed time:
 - https://stackoverflow.com/questions/13263277/difference-between-stdsystem-clock-and-stdsteady-clock
+- http://www.modernescpp.com/index.php/the-three-clocks
+- Windows has a very bad interval resolution: https://stackoverflow.com/questions/16299029/resolution-of-stdchronohigh-resolution-clock-doesnt-correspond-to-measureme
+
+# The thing with M_PI and other math constants:
+- https://stackoverflow.com/questions/6563810/m-pi-works-with-math-h-but-not-with-cmath-in-visual-studio
