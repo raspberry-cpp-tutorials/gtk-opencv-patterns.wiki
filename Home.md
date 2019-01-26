@@ -12,6 +12,9 @@ Further reading:
 
 ![Loosely coupled modules with event bus](https://raw.githubusercontent.com/raspberry-cpp-tutorials/images/master/gtk-opencv-image-processing-cpp-application-design-loosely-coupled-modules-event-bus.png)
 
+# Step 3 - Loosely coupled modules with execution context
+
+![Loosely coupled modules with execution context](https://raw.githubusercontent.com/raspberry-cpp-tutorials/images/master/gtk-opencv-image-processing-cpp-application-design-loosely-coupled-modules-execution-context.png)
 
 # Event handlers return value
 - https://developer.gnome.org/gtkmm-tutorial/stable/sec-xeventsignals.html.en
