@@ -8,6 +8,11 @@ Further reading:
 - See an example of multi-threading. Note the use of Glib::Dispatcher: https://developer.gnome.org/gtkmm-tutorial/stable/sec-multithread-example.html.en
 - Using a Glib::Dispatcher: https://developer.gnome.org/gtkmm-tutorial/stable/sec-using-glib-dispatcher.html.en
 
+# Step 2 - Loosely coupled modules with event bus
+
+![Loosely coupled modules with event bus](https://raw.githubusercontent.com/raspberry-cpp-tutorials/images/master/gtk-opencv-image-processing-cpp-application-design-loosely-coupled-modules-event-bus.png)
+
+
 # Event handlers return value
 - https://developer.gnome.org/gtkmm-tutorial/stable/sec-xeventsignals.html.en
 - *true* if the event has been handled, and nothing is left to do. In this case the event is considered as dealt with.
